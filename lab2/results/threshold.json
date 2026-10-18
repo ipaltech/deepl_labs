@@ -1,0 +1,7 @@
+{
+  "threshold": 0.03119388222694397,
+  "selected_on": "validation",
+  "rule": "score >= threshold",
+  "cost": "10 * FN + FP",
+  "tie_break": "largest threshold"
+}

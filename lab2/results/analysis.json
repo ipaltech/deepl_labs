@@ -1,0 +1,5 @@
+{
+  "validation_roc_auc": 0.9733178958233664,
+  "roc_auc_undefined_reason": null,
+  "validation_candidate_count": 55945
+}

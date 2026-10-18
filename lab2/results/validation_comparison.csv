@@ -1,0 +1,4 @@
+rule,threshold,TP,FP,FN,TN,C,precision,recall,precision_undefined_reason,recall_undefined_reason
+0.5,0.5,71,9,27,56854,279,0.8875,0.7244897959183674,,
+t*,0.03119388222694397,82,34,16,56829,194,0.7068965517241379,0.8367346938775511,,
++inf,inf,0,0,98,56863,980,,0.0,TP + FP = 0: no positive predictions.,

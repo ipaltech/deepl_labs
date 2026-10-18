@@ -1,0 +1,20 @@
+[project]
+name = "dl-lab2"
+version = "0.1.0"
+description = "Поріг рішення під асиметричну ціну помилок"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2,<3",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.5,<2",
+    "torch>=2.5,<3",
+    "matplotlib>=3.9,<4",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
