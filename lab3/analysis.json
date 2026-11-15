@@ -1,0 +1,126 @@
+{
+  "split_sha256": "148dad92de9a18670c177df9f8757aa6519fb0ea6d74a8ba723cfc4453f0a1bc",
+  "model_sha256": "3c48cba007f91df8f46a5e69be6833d21d2042e04b592f72e8e55e5ef71ae21f",
+  "effects": {
+    "F_scratch_1": 0.5080740147829944,
+    "mean_frozen": 0.8837657141829945,
+    "range_frozen": 0.010095240174428088,
+    "mean_unfreeze": 0.8785449030750053,
+    "range_unfreeze": 0.03250411772981898,
+    "R": 0.03250411772981898,
+    "delta_pre": 0.37569169940000013,
+    "delta_unf": -0.0052208111079892205,
+    "delta_total": 0.3704708882920109
+  },
+  "selected": {
+    "regime": "frozen",
+    "seed": 3,
+    "validation_macro_f1": 0.8885955696095422
+  },
+  "test": {
+    "device": "cpu",
+    "n": 1502,
+    "macro_f1": 0.891912624642122,
+    "accuracy": 0.8901464713715047,
+    "accuracy_se": 0.008068685291986602,
+    "test_minus_validation": 0.00331705503257973,
+    "confusion_matrix": [
+      [
+        187,
+        2,
+        0,
+        1,
+        2,
+        27
+      ],
+      [
+        0,
+        237,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        215,
+        49,
+        10,
+        2
+      ],
+      [
+        1,
+        0,
+        40,
+        212,
+        10,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        250,
+        0
+      ],
+      [
+        12,
+        0,
+        0,
+        2,
+        1,
+        236
+      ]
+    ]
+  },
+  "errors": [
+    {
+      "file": "20179.jpg",
+      "true": 2,
+      "predicted": 3,
+      "probability": 0.8772454652158662,
+      "pair_count": 49,
+      "index": 713
+    },
+    {
+      "file": "20116.jpg",
+      "true": 3,
+      "predicted": 2,
+      "probability": 0.600690866116127,
+      "pair_count": 40,
+      "index": 790
+    },
+    {
+      "file": "20083.jpg",
+      "true": 0,
+      "predicted": 5,
+      "probability": 0.5937616172838579,
+      "pair_count": 27,
+      "index": 205
+    },
+    {
+      "file": "20353.jpg",
+      "true": 5,
+      "predicted": 0,
+      "probability": 0.8439238817861108,
+      "pair_count": 12,
+      "index": 1496
+    },
+    {
+      "file": "20243.jpg",
+      "true": 2,
+      "predicted": 4,
+      "probability": 0.8064782347537388,
+      "pair_count": 10,
+      "index": 495
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "runs": 7,
+    "epochs": 56,
+    "optimizer_steps": 2128
+  }
+}
