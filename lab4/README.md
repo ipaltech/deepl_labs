@@ -62,7 +62,7 @@ uv run --project lab4 --locked python -X utf8 lab4/main.py --model lab3/lab3_mod
 $b$ — кількість зображень, на яких правильна лише INT8, а $c$ — лише FP32.
 
 $$
-\Delta_{\rm acc}=\operatorname{acc}_{\rm INT8}-\operatorname{acc}_{\rm FP32}=\frac{b-c}{n},
+\Delta_{\rm acc}=\mathrm{acc}_{\rm INT8}-\mathrm{acc}_{\rm FP32}=\frac{b-c}{n},
 \qquad SE(\Delta_{\rm acc})\approx\frac{\sqrt{b+c}}{n},\qquad n=1502.
 $$
 
@@ -72,7 +72,7 @@ $$
 
 ## 4. Дослід із потензорними вагами
 
-Для 20 згорток FP32 ваги взято з `graph.initializer` за другим входом `Conv`. Для вихідного каналу $\alpha_c=\max_{w\in W_c}|w|$, а для згортки $r=\max_c\alpha_c/\operatorname{median}_c\alpha_c$. Поканальний крок залежить від $\alpha_c$, потензорний — від $\max_j\alpha_j$. Канал $c$ при цьому втрачає близько $\log_2(\max_j\alpha_j/\alpha_c)$ ефективних бітів.
+Для 20 згорток FP32 ваги взято з `graph.initializer` за другим входом `Conv`. Для вихідного каналу $\alpha_c=\max_{w\in W_c}|w|$, а для згортки $r=\frac{\max_c\alpha_c}{\mathrm{median}_c\alpha_c}$. Поканальний крок залежить від $\alpha_c$, потензорний — від $\max_j\alpha_j$. Канал $c$ при цьому втрачає близько $\log_2(\max_j\alpha_j/\alpha_c)$ ефективних бітів.
 
 | Згортка | $r$ | $\log_2(r)$ |
 |---|---:|---:|
