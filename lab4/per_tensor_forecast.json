@@ -1,0 +1,40 @@
+{
+  "recorded_at_utc": "2026-11-29T15:20:52.675170+00:00",
+  "sha256": {
+    "model": "3c48cba007f91df8f46a5e69be6833d21d2042e04b592f72e8e55e5ef71ae21f",
+    "split": "148dad92de9a18670c177df9f8757aa6519fb0ea6d74a8ba723cfc4453f0a1bc"
+  },
+  "evidence": {
+    "median_r": 3.4448527806615354,
+    "median_bit_loss": 1.7844423291856277,
+    "per_channel": {
+      "n": 1502,
+      "macro_f1": 0.8918196102449171,
+      "accuracy": 0.8901464713715047,
+      "correct": 1337,
+      "prediction_agreement": 0.9906790945406125,
+      "matching_predictions": 1488,
+      "different_predictions_both_wrong": 0,
+      "paired_accuracy": {
+        "both_correct": 1330,
+        "both_wrong": 158,
+        "b": 7,
+        "c": 7,
+        "delta_acc": 0.0,
+        "se_delta_acc": 0.002491116768824195,
+        "abs_b_minus_c": 0,
+        "threshold_counts": 7.483314773547883,
+        "verdict": "within_noise",
+        "se_single_fp32": 0.008068685291986602,
+        "se_single_over_paired": 3.238983171308752,
+        "se_ratio_status": "defined"
+      }
+    }
+  },
+  "expected": {
+    "lower_agreement": true,
+    "lower_macro_f1": true,
+    "accuracy_beyond_noise": false
+  },
+  "text": "Очікую, що згода з FP32 і Macro-F1 знизяться порівняно з per-channel. Медіана $r$ за згортками становить 3.445, що відповідає втраті близько 1.784 біта для типового медіанного каналу. Спільний крок грубіше округлюватиме ваги каналів із малими діапазонами. Поканальна модель має згоду 0.9907 і Macro-F1 0.891820 (b=7, c=7). Очікую, що зміна accuracy потензорної моделі відносно FP32 залишиться в межах шуму. Грубіше округлення може змінити класи в обох напрямах, а виправлені й додані помилки віднімаються одна від одної у різниці accuracy."
+}

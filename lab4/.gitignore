@@ -1,0 +1,7 @@
+/.cache/
+/.venv/
+/artifacts/
+/data/
+__pycache__/
+*.onnx
+*.onnx.data
